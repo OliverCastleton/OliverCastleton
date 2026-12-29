@@ -1,0 +1,5 @@
+[
+  { "name": "yearline-calendar", "oneLiner": "Your whole year on one screen, with a JSON file AI tools can edit", "category": "app", "url": "https://github.com/OliverCastleton/yearline-calendar", "status": "alpha", "demo": "https://olivercastleton.github.io/yearline-calendar/" },
+  { "name": "macro-numpad", "oneLiner": "Turn a spare numpad into a context-aware macropad", "category": "tool", "url": "https://github.com/OliverCastleton/macro-numpad", "status": "published" },
+  { "name": "omarchy-setup", "oneLiner": "One-line Omarchy setup", "category": "tool", "url": "https://github.com/OliverCastleton/omarchy-setup", "status": "published" }
+]
